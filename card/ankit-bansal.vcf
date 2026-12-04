@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Bansal;Ankit;;;
+FN:Ankit Bansal
+TITLE:Full Stack Engineer - AI & LLM Products
+ORG:DevsLane
+EMAIL;TYPE=INTERNET,WORK:ankitbansalwork@gmail.com
+URL;TYPE=WORK:https://ankitwww99.github.io
+item1.URL:https://www.linkedin.com/in/ankitwww99/
+item1.X-ABLabel:LinkedIn
+ADR;TYPE=WORK:;;;Noida;Uttar Pradesh;;India
+NOTE:Full stack engineer building AI products end to end: voice AI\, PWAs\, LLM pipelines.
+END:VCARD

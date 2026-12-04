@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ankit Bansal | Contact card</title>
+<meta name="description" content="Ankit Bansal, Full Stack Engineer · AI & LLM Products. LinkedIn, portfolio, email, resume, and save my contact.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://ankitwww99.github.io/card/">
+<meta property="og:title" content="Ankit Bansal | Full Stack Engineer · AI & LLM Products">
+<meta property="og:description" content="Save my contact, or open my LinkedIn, portfolio and resume.">
+<meta property="og:image" content="https://ankitwww99.github.io/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e1f26">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --night: #0e1f26; --coral: #ff6f59; --mustard: #f2b134; --teal: #2bb3a3; --muted: #b9cfcc; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { min-height: 100%; }
+  body { font: 16px/1.5 Nunito, system-ui, -apple-system, sans-serif; color: #fff; display: grid; place-items: center;
+         min-height: 100vh; padding: 28px 18px calc(28px + env(safe-area-inset-bottom));
+         background: radial-gradient(600px 420px at 10% 0%, #1f5160 0%, transparent 65%),
+                     radial-gradient(520px 420px at 100% 100%, #3d2c50 0%, transparent 65%), var(--night); }
+  .card { width: 100%; max-width: 400px; text-align: center; }
+  .logo { width: 76px; height: 76px; border-radius: 20px; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+  .hi { margin-top: 18px; font: 700 26px Caveat, cursive; color: var(--mustard); }
+  h1 { font: 700 54px/1 Caveat, cursive; }
+  .role { margin-top: 8px; font-weight: 800; color: #e9f1f0; }
+  .role em { font-style: normal; color: var(--coral); }
+  .loc { margin-top: 2px; font-size: 14px; color: var(--muted); }
+  .links { display: grid; gap: 10px; margin-top: 26px; }
+  .links a, .toggle { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 52px;
+          padding: 12px 18px; border-radius: 14px; font: 800 16px Nunito, sans-serif; color: #fff; text-decoration: none;
+          background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); cursor: pointer;
+          transition: transform .15s, background .15s; }
+  .links a:active, .toggle:active { transform: scale(.98); }
+  .links a:hover { background: rgba(255,255,255,.12); }
+  .links a.save { background: var(--coral); border-color: var(--coral); box-shadow: 0 8px 24px -8px rgba(255,111,89,.7); }
+  .links svg, .toggle svg { width: 20px; height: 20px; flex: none; }
+  .toggle { margin-top: 18px; background: none; border-style: dashed; color: var(--mustard); }
+  .qr { margin-top: 18px; }
+  .qr .tile { background: #fff; border-radius: 22px; padding: 16px; box-shadow: 0 20px 50px -20px rgba(0,0,0,.6); }
+  .qr img { display: block; width: 100%; height: auto; }
+  .qr p { margin-top: 10px; font: 700 22px Caveat, cursive; color: var(--mustard); }
+  .foot { margin-top: 22px; font-size: 13px; color: var(--muted); }
+  .foot a { color: var(--muted); }
+  /* owner mode (#qr): QR first and large, so it can be shown across a table */
+  body.show-qr .qr { order: -1; margin: 0 0 18px; }
+  .stack { display: flex; flex-direction: column; }
+</style>
+</head>
+<body>
+<main class="card">
+  <img class="logo" src="../icon-192.png" alt="" width="76" height="76">
+  <p class="hi">Hey there, I'm</p>
+  <h1>Ankit Bansal</h1>
+  <p class="role">Full Stack Engineer · <em>AI &amp; LLM Products</em></p>
+  <p class="loc">Noida, India</p>
+
+  <div class="stack">
+    <section class="qr" id="qr" hidden>
+      <div class="tile"><img src="qr.svg" alt="QR code that opens this card: ankitwww99.github.io/card" width="300" height="300"></div>
+      <p>Scan to open my card</p>
+    </section>
+
+    <nav class="links" aria-label="Contact links">
+      <a class="save" href="ankit-bansal.vcf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></svg>Save contact</a>
+      <a href="https://www.linkedin.com/in/ankitwww99/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
+      <a href="https://ankitwww99.github.io/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Portfolio</a>
+      <a href="mailto:ankitbansalwork@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+      <a href="https://drive.google.com/file/d/1PAjB_N6arzl3AvYmKONE8QWgcz9L9GvI/view?usp=sharing" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg>Resume (PDF)</a>
+    </nav>
+  </div>
+
+  <button class="toggle" id="toggle" type="button" aria-controls="qr" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-4M17 21h0"/></svg><span>Show QR code</span></button>
+
+  <p class="foot"><a href="https://ankitwww99.github.io/">ankitwww99.github.io</a></p>
+</main>
+<script>
+  // #qr (e.g. a home-screen bookmark) opens with the QR code shown first, ready to be scanned
+  var qr = document.getElementById('qr'), btn = document.getElementById('toggle');
+  function show(on) {
+    qr.hidden = !on;
+    document.body.classList.toggle('show-qr', on);
+    btn.setAttribute('aria-expanded', on);
+    btn.querySelector('span').textContent = on ? 'Hide QR code' : 'Show QR code';
+  }
+  btn.addEventListener('click', function () { show(qr.hidden); });
+  show(location.hash === '#qr');
+</script>
+</body>
+</html>
